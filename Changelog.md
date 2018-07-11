@@ -1,4 +1,4 @@
-# v0.1 (2018-12-07)
+## v0.1 (2018-12-07)
 - First Release
 - [Full Changelog](https://github.com/bBlocks/powergrid/compare/a4564a21ce48789309b1df4d7f3246f51b15e1fe...3f64087b27cf471d53ea85653e3b1204964fc0fd)
 
