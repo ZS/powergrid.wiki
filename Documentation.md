@@ -1,2 +1,2 @@
-#Aligning items in the grid
+# Aligning items in the grid
 ...
