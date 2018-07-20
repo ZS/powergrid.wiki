@@ -1,12 +1,10 @@
-# CSS grid layout in production
+# What?
 
-## What?
+# How?
 
-## How?
+# Why?
 
-## Why?
-
-## Holy grail layout
+# Holy grail layout
 
 ![](hollyGrailScreen.png)
 
