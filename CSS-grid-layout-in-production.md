@@ -1,5 +1,4 @@
-I hope you are excited about a new addition to CSS supported by all major browsers. A grid layout. Our team decided to try it in one of our UI library modules for layouts. But we have to support IE11 for the next 100 years and after tone of reading and trying and testing we found something that can be used in production.
-
+I hope you are excited about a new addition to CSS supported by all major browsers. A grid layout. Our team decided to try it in our library for layouts. Having a need to support IE11 for the next 100 years and after tone of reading and trying and testing we found something that can be used in production efficiently.
 
 # How?
 
