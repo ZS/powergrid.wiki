@@ -3,7 +3,7 @@
 This wiki is the main source of documentation for people using (or contributing to) the Powergrid project. 
 If this is your first time hearing about Powergrid, we recommend using our [demo page](https://zs.github.io/powergrid/) to get an idea about the project.
 
-1. [What is Powergrid ?](https://github.com/ZS/powergrid/wiki/Home/_edit#what-is-powergrid-)
+1. [What is Powergrid ?](https://github.com/ZS/powergrid/wiki#what-is-powergrid-)
 2. [What is Powergrid for ?](https://github.com/ZS/powergrid/wiki/Home/_edit#what-is-powergrid-for-)
 3. [What problem does Powergrid solve ?](https://github.com/ZS/powergrid/wiki/Home/_edit#what-problem-does-powergrid-solve-)
 
