@@ -15,4 +15,10 @@ Powergrid is an easy to use yet a powerful tool to readily build a cross-browser
 
 ### What is Powergrid for ?
 
+Powergrid is a tool using which anyone having little bit knowledge about HTML/CSS can create a grid layout. It also helps to learn about CSS grid system while playing with this tool. Let us tell you a bit about CSS Grid first. 
+
+CSS Grid layout is the latest and most powerful known layout system available in CSS. It can handle both rows and columns that's why also known as 2-dimensional sytem. It has solved many problems that we have come across or tried to hack them around using properties like positioning, floats, inline-block, etc while creating a layout.
+
+But as it is a new system, it is quite difficult to make a proper layout using this without having a prior experience or practice on CSS Grid. That's why we have developed Powergrid which will help you to create a structure for your layout using CSS grid.   
+    
 ### What problem does Powergrid solve ?
