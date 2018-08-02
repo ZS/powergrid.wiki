@@ -173,4 +173,5 @@ document.body.append(style);
 ```
 
 You should get something like this. Enjoy :v: 
+
 ![image](https://user-images.githubusercontent.com/4261252/43598661-e13f506e-964a-11e8-8bf0-b3f54a7cfd1c.png)
