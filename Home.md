@@ -22,3 +22,9 @@ CSS Grid layout is the latest and most powerful known layout system available in
 But as it is a new system, it is quite difficult to make a proper layout using this without having a prior experience or practice on CSS Grid. That's why we have developed Powergrid which will help you to create a structure for your layout using CSS grid.   
     
 ### What problem does Powergrid solve ?
+
+One of the main problems with CSS grid is the browser compatibility. You will have your work cut out to make the consistent layout with CSS Grid in different browsers. And requires considerable mental effort while working with IE. But while using Powergrid you don't need worry about such issues as we it handles all such things for you. Please go through our [approach](https://github.com/ZS/powergrid/wiki/Documentation#our-approach) if you are curious to know how Powergrid handles this. 
+
+Also if you are totally new to CSS/HTML or grid systems, then also you don't need to worry as Powergrid provides a user interface to configure(or create) a layout. After creating creating a layout, you can get its HTML and CSS within this tool only.
+
+Another thing with the grid is that it itself is invisible till the content(elements) are added into it. Although Firefox provides a cool tool for inspecting the grid but with the PowerGrid its more easy to check the layout with nice visuals. Go through our [examples](https://github.com/ZS/powergrid/wiki/Examples) for getting a better idea about this.           
