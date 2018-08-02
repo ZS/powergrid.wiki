@@ -10,3 +10,8 @@ This approach is an alternative to existing solutions in popular libraries like 
 
 # Aligning items in the grid
 ...
+
+
+# Using with other playground.
+Powegrid styles are generated with our major module `powegrid.js`. This enables use it in nodejs or in your project through javascript as part of your build process or for more...
+
