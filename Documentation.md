@@ -20,14 +20,90 @@ Checkout an [example](http://jsfiddle.net/w0s4xmc0/25167/).
 
 You can follow this steps.
 
-Include script and add styles
+### Include powergrid script and optionally add decorative styles 
 ```html
 <script src="https://zs.github.io/powergrid/powergrid.umd.js"></script>
 <style>
+/* General styles */
+body,
+html {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  min-height: 100%;
+  background: rgba(50, 50, 50, 0.5);
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+}
+
+.fluid {
+  width: 100%;
+  height: 100%;
+  overflow:auto; /* this helps to stretch container */
+}
+
+/* Decorate cells for better identification */
+#grid {
+  background: transparent;
+}
+
+#grid>div {
+  background: white;
+  padding: 10px;
+  border: 1px solid #c0c0c0;
+  box-shadow: 1px 1px 1px #000;
+  border-radius: 10px;
+  color: #000;
+  text-shadow: 1px 1px #c0c0c0;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#grid>div:nth-child(n+1) {
+  background: rgba(0, 255, 0, 0.5);
+  border: 1px solid green;
+}
+
+#grid>div:nth-child(2n) {
+  background: rgba(0, 255, 255, 0.5);
+  border: 1px solid lightblue;
+}
+
+#grid>div:nth-child(3n) {
+  background: rgba(0, 0, 255, 0.5);
+  border: 1px solid blue;
+}
+
+#grid>div:nth-child(4n) {
+  background: rgba(255, 0, 255, 0.5);
+  border: 1px solid purple;
+}
+
+#grid>div:nth-child(5n) {
+  background: rgba(255, 0, 0, 0.5);
+  border: 1px solid red;
+}
+
+#grid>div:nth-child(6n) {
+  background: rgba(255, 127, 0, 0.5);
+  border: 1px solid orange;
+}
+
+#grid>div:nth-child(7n) {
+  background: rgba(255, 255, 0, 0.5);
+  border: 1px solid yellow;
+}
+
+#grid>div:nth-child(8n) {
+  background: rgba(0, 255, 0, 0.5);
+  border: 1px solid green;
+}
+#grid>div:nth-child(n).selected-grid{
+  border: 2px dashed black;
+}
 </style>
 ```
 
-Set a configuration
+### Set a configuration
 ```javascript
 var config = {
 	name: 'Power Grid',
@@ -75,7 +151,7 @@ var config = {
 };
 ```
 
-Generate CSS styles dynamically
+### Generate CSS styles dynamically
 ```javascript
 var css = powergrid.toCss(config);
 var style = document.createElement('style');
@@ -83,3 +159,18 @@ style.setAttribute("rel", "stylesheet");
 style.innerHTML = css;
 document.body.append(style);
 ```
+### Add a grid html
+```html
+<div class="pg-grid fluid" id="grid">
+    <div class="pg-col-span-2">Big-image</div>
+    <div class="pg-col-3">Small-image</div>
+    <div class="pg-col-1 pg-row-2">Small-image</div>
+    <div class="pg-col-2 pg-row-2 pg-col-span-2">Big-image</div>
+    <div class="pg-col-1 pg-row-3">Small-image</div>
+    <div class="pg-col-2 pg-row-3">Small-image</div>
+    <div class="pg-col-3 pg-row-3">Small-image</div>
+</div>
+```
+
+You should get something like this. Enjoy :v: 
+![image](https://user-images.githubusercontent.com/4261252/43598661-e13f506e-964a-11e8-8bf0-b3f54a7cfd1c.png)
