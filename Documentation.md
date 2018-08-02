@@ -12,6 +12,74 @@ This approach is an alternative to existing solutions in popular libraries like 
 ...
 
 
-# Using with other playground.
-Powegrid styles are generated with our major module `powegrid.js`. This enables use it in nodejs or in your project through javascript as part of your build process or for more...
+# Using Powergrid in javascript
+We have more ways of using :1234: Powergrid besides the demo page. 
+Powegrid styles are generated with our major module `powegrid.js`. This enables to use it in nodejs in your project as part of a build process or in js playgrounds like `jsfiddle` or `CodePen`.
 
+Checkout an [example](http://jsfiddle.net/w0s4xmc0/25167/).
+
+You can follow this steps.
+
+Include script and add styles
+```html
+<script src="https://zs.github.io/powergrid/powergrid.umd.js"></script>
+<style>
+</style>
+```
+
+Set a configuration
+```javascript
+var config = {
+	name: 'Power Grid',
+	version: '0.1.0',
+	url: 'https://github.com/ZS/powergrid/',
+	cols: ['minmax(max-content,1fr)', '1fr', '100px', '100vw'],
+	rows: ['minmax(max-content,1fr)', 'minmax(max-content,1fr)', 'minmax(max-content,1fr)'],
+	align: 'center',
+	justify: 'end',
+	cells: [
+		{
+			text: '1231231231'
+		},
+		{
+		},
+		{
+		},
+		{
+		},
+		{
+			col: 1,
+			colSpan: 4
+		},
+		{
+			align: 'center',
+			justify: 'end'
+		},
+		{
+			row: 2,
+			rowSpan: 2,
+			order: 1
+		},
+		{
+		},
+		{
+		},
+		{
+		},
+		{
+		},
+		{
+		}
+	],
+	prefix: 'pg-',
+};
+```
+
+Generate CSS styles dynamically
+```javascript
+var css = powergrid.toCss(config);
+var style = document.createElement('style');
+style.setAttribute("rel", "stylesheet");
+style.innerHTML = css;
+document.body.append(style);
+```
