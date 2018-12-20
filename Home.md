@@ -9,7 +9,7 @@ If this is your first time hearing about Powergrid, we recommend using our [demo
 
 
 ### What is Powergrid ?
-![](https://user-images.githubusercontent.com/3293662/43142489-236b0a5e-8f76-11e8-9cfe-96e387c4e22e.png)
+![](https://user-images.githubusercontent.com/40471992/50286013-0b1aa300-0484-11e9-9b0a-648d155e5a2e.png)
 
 Powergrid is an easy to use yet a powerful tool to readily build a cross-browser CSS Grid system. It provides a simple interface where we can create our own grid without thinking much about browser compatibility. We can also learn about CSS Grid while playing around with this tool as it also provides the source code of the built Grid.
 
