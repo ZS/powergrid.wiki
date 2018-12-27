@@ -8,7 +8,7 @@ It comes up with a pre-loaded grid, so that, you can make changes and see the la
 
 You can click on anywhere on the grid and it will open a configuration modal where you can configure the grid, see the source code and copy it.
 
-![](https://user-images.githubusercontent.com/3293662/43142672-907008c0-8f76-11e8-8fde-8574642fddf2.png)
+![image](https://user-images.githubusercontent.com/40471992/50476182-3570e100-09ed-11e9-94a6-68815db34972.png)
 
 ## Configuring your grid
 Click on "Configure Grid" option in side panel to open the popup where you can add/delete/modify the grid settings. Click OK to apply your changes.
