@@ -1,4 +1,4 @@
-I hope you are excited about a new addition to CSS supported by all major browsers. A grid layout. Our team decided to try it in our library for layouts. Having a need to support IE11 for the next 100 years and after tone of reading and trying and testing we found something that can be used in production efficiently.
+I hope you are excited about a new addition to CSS supported by all major browsers. A grid layout. Our team decided to try it in our library for layouts. Having a need to support IE11 for the next 100 years and after the tone of reading and trying and testing we found something that can be used in production efficiently.
 
 # Getting started
 To start playing with Powergrid tool and to check it's real power, you can follow the [instructions](https://github.com/ZS/powergrid#how-to-install) to install it locally OR you can also visit the [demo](https://zs.github.io/powergrid/?q=eyJuYW1lIjoiUG93ZXIgR3JpZCIsInZlcnNpb24iOiIwLjEuMCIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9aUy9wb3dlcmdyaWQvIiwiY29scyI6WyJhdXRvIiwibWlubWF4KG1pbi1jb250ZW50LDFmcikiLCJhdXRvIl0sInJvd3MiOlsiYXV0byIsIm1pbm1heChtaW4tY29udGVudCwxZnIpIiwiYXV0byJdLCJjZWxscyI6W3sidGV4dCI6IkhlYWRlciIsImNvbFNwYW4iOjMsImNvbCI6MSwicm93IjoxfSx7InRleHQiOiJOYXYiLCJjb2wiOjEsInJvdyI6Mn0seyJ0ZXh0IjoiQm9keSIsImNvbCI6Miwicm93IjoyfSx7InRleHQiOiJBc2lkZSIsImNvbCI6Mywicm93IjoyfSx7InRleHQiOiJGb290ZXIiLCJjb2wiOjEsInJvdyI6MywiY29sU3BhbiI6M31dLCJwcmVmaXgiOiJwZy0ifQ==) page.
@@ -6,7 +6,7 @@ It comes up with a pre-loaded grid, so that, you can make changes and see the la
 
 ![](https://user-images.githubusercontent.com/40471992/50286013-0b1aa300-0484-11e9-9b0a-648d155e5a2e.png)
 
-You can click on the icon on top right corner to open the configuration panel.
+You can click on anywhere on the grid and it will open a configuration modal where you can configure the grid, see the source code and copy it.
 
 ![](https://user-images.githubusercontent.com/3293662/43142672-907008c0-8f76-11e8-8fde-8574642fddf2.png)
 
