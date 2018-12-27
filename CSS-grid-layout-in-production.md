@@ -12,9 +12,9 @@ You can click on anywhere on the grid and it will open a configuration modal whe
 
 ## Configuring your grid
 Click on "Configure Grid" option in side panel to open the popup where you can add/delete/modify the grid settings. Click OK to apply your changes.
+You can configure the grid either using a grid setting tab where you will find a nice user interface to configure the grid or you can go to configure JSON tab to configure it using a JSON. 
 
-![](https://user-images.githubusercontent.com/3293662/43142979-5ca9640e-8f77-11e8-85b6-8ae62bd99eea.png)
- 
+![image](https://user-images.githubusercontent.com/40471992/50476435-28a0bd00-09ee-11e9-9592-8de2a4094b9d.png)
 
 # Why?
 
