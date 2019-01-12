@@ -9,3 +9,5 @@ But we also compensate for missing features like grid gutters and auto placement
 This approach is an alternative to existing solutions in popular libraries like [MDC](https://material.io/develop/web/components/layout-grid/) to fall-back to the flex box. 
 
 
+# More topics
+* [Placing items on the grid](https://github.com/ZS/powergrid/wiki/Placing-items-on-the-grid)
