@@ -11,4 +11,4 @@ This approach is an alternative to existing solutions in popular libraries like 
 
 # More topics
 * [Placing items on the grid](https://github.com/ZS/powergrid/wiki/Placing-items-on-the-grid)
-* [Creating grids with Javascript] (https://github.com/ZS/powergrid/wiki/Using-Powergrid-in-javascript)
+* [Creating grids with Javascript](https://github.com/ZS/powergrid/wiki/Using-Powergrid-in-javascript)
