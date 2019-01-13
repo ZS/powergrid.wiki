@@ -8,4 +8,5 @@ Checkout this [example](https://zs.github.io/powergrid/?q=eyJuYW1lIjoiUG93ZXIgR3
 ![image](https://user-images.githubusercontent.com/4261252/51079835-cf46b800-1694-11e9-903a-79b9c3e1472b.png)
 
 
+Credits: [Placeholder.com](https://placeholder.com/)
 
