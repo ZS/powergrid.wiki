@@ -1,5 +1,5 @@
 It is often important to try your layout with some content. More content could stretch container or containers would cut the content. 
-You can use `unbreakabletext` or use our handy feature to add images inside containers.
+You can use `unbreakabletext` or our handy feature to add images inside containers.
 
 Just place special directive in the cell text `img-250-50`. This would add an images of 250px width and 50px height.
 
